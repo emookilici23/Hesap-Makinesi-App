@@ -1,0 +1,1 @@
+Java ve XML kullanılarak Android Studio ile geliştirilen basit bir dört işlem hesap makinesi uygulamasıdır. Kullanıcıdan alınan iki sayı ile toplama, çıkarma, çarpma ve bölme işlemleri yapılabilmektedir. Ondalıklı sayı desteği ve sade bir arayüz sunmaktadır.
