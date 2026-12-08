@@ -102,6 +102,7 @@
         android:layout_marginStart="52dp"
         android:layout_marginBottom="48dp"
         android:backgroundTint="#FF9500"
+        android:onClick="böl"
         android:text="/"
         android:textSize="24sp"
         app:layout_constraintBottom_toTopOf="@+id/textView4"
